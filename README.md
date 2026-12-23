@@ -10,12 +10,14 @@
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/title_projects_dark.svg"><img src="assets/title_projects_light.svg" height="38" alt="Projects"></picture></h2>
 
+<a href="https://github.com/Jihwan93/seoul-subway-ad-targeting">
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/card_subway_mobile_dark.svg">
   <source media="(max-width: 600px)" srcset="assets/card_subway_mobile_light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/card_subway_wide_dark.svg">
-  <img src="assets/card_subway_wide_light.svg" width="100%" alt="서울 지하철 광고 타겟팅, 공개 예정. 문제: 시간대별 유동인구를 반영한 광고 역 선정. 역할: 데이터 수집, 역명 전처리, 시간대별 군집화 (5인 팀). 결과: 230개 역 유형화, 광고 후보 93개 역 분류">
+  <img src="assets/card_subway_wide_light.svg" width="100%" alt="서울 지하철 광고 타겟팅, 코드 보기. 문제: 시간대별 유동인구를 반영한 광고 역 선정. 역할: 데이터 수집, 역명 전처리, 시간대별 군집화 (5인 팀). 결과: 230개 역 유형화, 광고 후보 93개 역 분류">
 </picture>
+</a>
 
 <a href="https://github.com/Jihwan93/korean-hate-speech-detection">
 <picture>
@@ -26,17 +28,19 @@
 </picture>
 </a>
 
+<a href="https://github.com/Jihwan93/public-rental-service-db">
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/card_db_mobile_dark.svg">
   <source media="(max-width: 600px)" srcset="assets/card_db_mobile_light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/card_db_wide_dark.svg">
-  <img src="assets/card_db_wide_light.svg" width="100%" alt="공공 대여 서비스 DB, 공개 예정. 문제: 생애주기별 대여 서비스 데이터 통합. 역할: 팀장, ERD·쿼리 설계 참여 (5인 팀). 결과: 테이블 37개, 컬럼 160개, 쿼리 57개 설계">
+  <img src="assets/card_db_wide_light.svg" width="100%" alt="공공 대여 서비스 DB, 코드 보기. 문제: 생애주기별 대여 서비스 데이터 통합. 역할: 팀장, ERD·쿼리 설계 참여 (5인 팀). 결과: 테이블 37개, 컬럼 160개, 쿼리 57개 설계">
 </picture>
+</a>
 
 <details>
 <summary>프로젝트 내용을 텍스트로 보기</summary>
 
-**서울 지하철 광고 타겟팅** (공개 예정)
+**서울 지하철 광고 타겟팅** ([코드 보기](https://github.com/Jihwan93/seoul-subway-ad-targeting))
 - 문제: 시간대별 유동인구를 반영한 광고 역 선정
 - 역할: 데이터 수집, 역명 전처리, 시간대별 군집화 (5인 팀)
 - 결과: 230개 역 유형화, 광고 후보 93개 역 분류
@@ -46,7 +50,7 @@
 - 역할: 팀장, 3차 필터 설계 (5인 팀)
 - 결과: Weighted F1 0.873 (n=110, 3차 필터 단독), K-디지털 트레이닝 실무프로젝트 발표회 대상
 
-**공공 대여 서비스 DB** (공개 예정)
+**공공 대여 서비스 DB** ([코드 보기](https://github.com/Jihwan93/public-rental-service-db))
 - 문제: 생애주기별 대여 서비스 데이터 통합
 - 역할: 팀장, ERD·쿼리 설계 참여 (5인 팀)
 - 결과: 테이블 37개, 컬럼 160개, 쿼리 57개 설계
