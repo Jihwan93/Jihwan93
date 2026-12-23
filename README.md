@@ -19,6 +19,8 @@
 </picture>
 </a>
 
+[지하철 대시보드 보기](https://public.tableau.com/app/profile/.40993409/viz/230_17978307323250/1)
+
 <a href="https://github.com/Jihwan93/korean-hate-speech-detection">
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/card_hate_mobile_dark.svg">
